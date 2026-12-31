@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAURO ROBLES // LAO — Archive, Portfolio &amp; CV</title>
+  <meta name="description" content="Lauro Robles (LAO) — Productor musical, DJ, curador sonoro, artista multidisciplinario y desarrollador DSP. Co-fundador de NAAFI y fundador de Extasis Records. Archivo de obra, portafolio y CV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script type="module" crossorigin src="./assets/index-Cu_hNgUn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Cf5D4qin.css">
+</head>
+<body>
+  <!-- MOBILE TOP BAR -->
+  <header class="mobile-header">
+    <a href="#overview" class="brand-compact">
+      <span class="status-dot"></span>
+      <span class="font-mono font-bold">LAURO ROBLES // LAO</span>
+    </a>
+    <div class="mobile-header-actions">
+      <button id="btn-theme-mobile" class="sys-btn" title="Cambiar tema">DAY/NIGHT</button>
+      <button id="btn-menu-toggle" class="sys-btn" aria-expanded="false" aria-controls="sidebar">INDEX [+]</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <!-- LEFT CYBERNETIC INDEX SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <div class="identity-block">
+          <div class="sys-tag">
+            <span class="status-dot"></span>
+            <span>SYS.ARCHIVE // V2.0</span>
+          </div>
+          <h1 class="brand-title">LAURO ROBLES</h1>
+          <div class="brand-alias">AKA: LAO — CDMX</div>
+          <div class="brand-coords">19.4326° N, 99.1332° W</div>
+        </div>
+
+        <nav class="index-nav" aria-label="Navegación principal">
+          <a href="#overview" class="nav-item active" data-section="overview">
+            <span class="nav-num">00</span>
+            <span class="nav-label">OVERVIEW &amp; BIO</span>
+          </a>
+          <a href="#news" class="nav-item" data-section="news">
+            <span class="nav-num">●</span>
+            <span class="nav-label">NEWS &amp; HIGHLIGHTS</span>
+            <span class="nav-count" id="count-news">4</span>
+          </a>
+          <a href="#discography" class="nav-item" data-section="discography">
+            <span class="nav-num">01</span>
+            <span class="nav-label">DISCOGRAPHY</span>
+            <span class="nav-count" id="count-discography">--</span>
+          </a>
+          <a href="#art" class="nav-item" data-section="art">
+            <span class="nav-num">02</span>
+            <span class="nav-label">ART &amp; EXHIBITIONS</span>
+            <span class="nav-count" id="count-art">--</span>
+          </a>
+          <a href="#dsp" class="nav-item" data-section="dsp">
+            <span class="nav-num">03</span>
+            <span class="nav-label">DSP &amp; SOFTWARE</span>
+            <span class="nav-count" id="count-dsp">--</span>
+          </a>
+          <a href="#mixes" class="nav-item" data-section="mixes">
+            <span class="nav-num">04</span>
+            <span class="nav-label">MIXES &amp; RADIO</span>
+            <span class="nav-count" id="count-mixes">--</span>
+          </a>
+          <a href="#videos" class="nav-item" data-section="videos">
+            <span class="nav-num">05</span>
+            <span class="nav-label">VIDEO ARCHIVE</span>
+            <span class="nav-count" id="count-videos">--</span>
+          </a>
+          <a href="#pedagogy" class="nav-item" data-section="pedagogy">
+            <span class="nav-num">06</span>
+            <span class="nav-label">PEDAGOGY &amp; STUDIO</span>
+            <span class="nav-count" id="count-pedagogy">--</span>
+          </a>
+          <a href="#cv" class="nav-item" data-section="cv">
+            <span class="nav-num">07</span>
+            <span class="nav-label">CV &amp; WORLD TOUR</span>
+            <span class="nav-count" id="count-cv">--</span>
+          </a>
+          <a href="#press" class="nav-item" data-section="press">
+            <span class="nav-num">08</span>
+            <span class="nav-label">PRESS ARCHIVE</span>
+            <span class="nav-count" id="count-press">--</span>
+          </a>
+          <a href="#contact" class="nav-item" data-section="contact">
+            <span class="nav-num">09</span>
+            <span class="nav-label">CONTACT &amp; LINKS</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="telemetry-row">
+          <span>CDMX_TIME</span>
+          <span id="live-clock" class="font-mono">--:--:--</span>
+        </div>
+        <div class="telemetry-row">
+          <span>MODE</span>
+          <button id="btn-theme-desktop" class="sys-btn-inline">[ DARK // LIGHT ]</button>
+        </div>
+        <div class="telemetry-row">
+          <span>AUDIO_DOCK</span>
+          <button id="btn-toggle-player-nav" class="sys-btn-inline">[ STANDBY ]</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT CANVAS -->
+    <main class="main-content">
+      <!-- 00 // OVERVIEW & BIO -->
+      <section id="overview" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">00</span>
+            <span class="section-kicker">DOSSIER // PRESENTATION &amp; SERVICES</span>
+          </div>
+        </div>
+
+        <div class="hero-identity-row">
+          <div class="hero-portrait-mini">
+            <img src="./images/lao_portrait.jpg" alt="Lauro Robles (LAO)" />
+          </div>
+          <div class="hero-intro-text">
+            <h2 class="section-title">LAURO ROBLES (LAO)</h2>
+            <div class="hero-subtitle">PRODUCER &bull; DJ &bull; SOUND ARCHITECT &bull; DSP DEVELOPER &mdash; CDMX</div>
+            <p class="lead-statement">
+              Productor musical, DJ, curador sonoro, artista multidisciplinario y desarrollador DSP. Co-fundador de <strong>NAAFI</strong> (2010–presente) y fundador / A&amp;R de <strong>Extasis Records</strong>. Dos décadas mutando el clubbing global, la música electrónica periférica, la ópera experimental (60ª Bienal de Venecia, Museo Anahuacalli) y el desarrollo de herramientas de audio en C++/JUCE y Web Audio.
+            </p>
+          </div>
+        </div>
+
+        <!-- PROFESSIONAL SERVICES PILLARS -->
+        <div class="services-pillars">
+          <a href="#cv" class="pillar-card">
+            <div class="pillar-num">01 // LIVE &amp; DJ</div>
+            <div class="pillar-title">Presentaciones</div>
+            <p class="pillar-desc">DJ sets, live acts y residencias internacionales en festivales, clubes y espacios culturales (Sónar, CTM, Unsound, Berghain, Boiler Room).</p>
+          </a>
+          <a href="#pedagogy" class="pillar-card">
+            <div class="pillar-num">02 // STUDIO</div>
+            <div class="pillar-title">Servicios de Producción</div>
+            <p class="pillar-desc">Producción musical, composición original y scoring para cine/arte, diseño sonoro y mezcla crítica por stems en estudio (CDMX).</p>
+          </a>
+          <a href="#pedagogy" class="pillar-card">
+            <div class="pillar-num">03 // EDUCATION</div>
+            <div class="pillar-title">Pedagogía</div>
+            <p class="pillar-desc">Curso interactivo Ableton 101, talleres, masterclasses, librerías de sonido y mentoría 1-a-1 en producción, mezcla y síntesis.</p>
+          </a>
+          <a href="#dsp" class="pillar-card">
+            <div class="pillar-num">04 // R&amp;D &amp; ART</div>
+            <div class="pillar-title">Proyectos e Investigación</div>
+            <p class="pillar-desc">Dirección musical, curaduría sonora, investigación sociomusical y desarrollo de instrumentos digitales / plugins DSP (C++/JUCE &amp; Web).</p>
+          </a>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-cell">
+            <div class="kpi-val">20+</div>
+            <div class="kpi-label">AÑOS DE TRAYECTORIA</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-val" id="kpi-releases">29</div>
+            <div class="kpi-label">RELEASES &amp; EDITS</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-val" id="kpi-cities">67</div>
+            <div class="kpi-label">CIUDADES EN GIRA</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-val" id="kpi-dsp">4</div>
+            <div class="kpi-label">DSP &amp; WEB TOOLS</div>
+          </div>
+        </div>
+
+        <div class="quick-actions">
+          <a href="#news" class="brutal-btn primary">NOTICIAS RECIENTES ↓</a>
+          <a href="#discography" class="brutal-btn">OBRA MUSICAL</a>
+          <a href="#dsp" class="brutal-btn">DSP &amp; WEB APPS</a>
+          <a href="#contact" class="brutal-btn">BOOKING / CONTACTO</a>
+        </div>
+      </section>
+
+      <!-- NEWS // RECENT HIGHLIGHTS -->
+      <section id="news" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">●</span>
+            <span class="section-kicker">DISPATCH // RECENT PROJECTS &amp; RELEASES</span>
+          </div>
+          <h2 class="section-title">NEWS &amp; HIGHLIGHTS</h2>
+        </div>
+        <div id="grid-news" class="news-grid"></div>
+      </section>
+
+      <!-- 01 // DISCOGRAPHY -->
+      <section id="discography" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">01</span>
+            <span class="section-kicker">AUDIO ARCHIVE // BANDCAMP &amp; SOUNDCLOUD</span>
+          </div>
+          <div class="section-title-row">
+            <h2 class="section-title">DISCOGRAPHY</h2>
+            <div class="filter-bar" id="discography-filters">
+              <button class="filter-btn active" data-filter="all">ALL</button>
+              <button class="filter-btn" data-filter="albums">ALBUMS</button>
+              <button class="filter-btn" data-filter="eps">EPs</button>
+              <button class="filter-btn" data-filter="singles">SINGLES</button>
+              <button class="filter-btn" data-filter="soundcloud">SOUNDCLOUD</button>
+            </div>
+          </div>
+        </div>
+        <div id="grid-discography" class="catalog-grid"></div>
+      </section>
+
+      <!-- 02 // ART & EXHIBITIONS -->
+      <section id="art" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">02</span>
+            <span class="section-kicker">PORTFOLIO // OPERA, CURATION &amp; INSTALLATIONS</span>
+          </div>
+          <h2 class="section-title">ART &amp; EXHIBITIONS</h2>
+        </div>
+        <div id="grid-art" class="portfolio-list"></div>
+      </section>
+
+      <!-- 03 // DSP & SOFTWARE -->
+      <section id="dsp" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">03</span>
+            <span class="section-kicker">CYBERNETIC TOOLS // C++ / JUCE / AUDIO PLUGINS</span>
+          </div>
+          <h2 class="section-title">DSP &amp; SOFTWARE</h2>
+        </div>
+        <p class="section-intro">
+          Instrumentos virtuales, procesadores de señal y herramientas algorítmicas desarrolladas en C++/JUCE. Disponibles en GitHub y Gumroad.
+        </p>
+        <div id="grid-dsp" class="catalog-grid dsp-grid"></div>
+      </section>
+
+      <!-- 04 // MIXES & BROADCASTS -->
+      <section id="mixes" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">04</span>
+            <span class="section-kicker">TRANSMISSIONS // BOILER ROOM, NTS, XLR8R, MUTEK</span>
+          </div>
+          <h2 class="section-title">MIXES &amp; RADIO</h2>
+        </div>
+        <div id="grid-mixes" class="catalog-grid"></div>
+      </section>
+
+      <!-- 05 // VIDEO ARCHIVE -->
+      <section id="videos" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">05</span>
+            <span class="section-kicker">AUDIOVISUAL // LIVE SETS &amp; PERFORMANCES</span>
+          </div>
+          <h2 class="section-title">VIDEO ARCHIVE</h2>
+        </div>
+
+        <div class="video-stage">
+          <div class="video-stage-bar">
+            <span id="video-stage-title" class="font-mono font-bold">Lao | Boiler Room Shenzhen (OIL Club)</span>
+            <span id="video-stage-badge" class="sys-badge">BOILER ROOM</span>
+          </div>
+          <div class="video-iframe-wrap">
+            <iframe
+              id="video-stage-iframe"
+              src="https://www.youtube-nocookie.com/embed/V0Q05GhLRdc"
+              title="Lao Video Archive"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+
+        <div id="grid-videos" class="video-archive-grid"></div>
+      </section>
+
+      <!-- 06 // PEDAGOGY & STUDIO -->
+      <section id="pedagogy" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">06</span>
+            <span class="section-kicker">KNOWLEDGE &amp; SERVICES // ABLETON, PACKS &amp; STUDIO</span>
+          </div>
+          <h2 class="section-title">PEDAGOGY &amp; STUDIO</h2>
+        </div>
+
+        <div class="pedagogy-top-grid">
+          <div class="feature-box">
+            <div class="feature-tag">CURSO INTERACTIVO ONLINE</div>
+            <h3 class="feature-title">Ableton 101 — Plataforma de Aprendizaje</h3>
+            <p class="body-copy">
+              Temario curricular completo, tutoriales, deconstrucción rítmica, diseño sonoro, síntesis y guía integral de producción musical.
+            </p>
+            <div class="feature-actions">
+              <a href="https://laurorobles.github.io/ableton101curso/index.html" target="_blank" rel="noopener" class="brutal-btn primary">INICIAR CURSO ABLETON 101 ↗</a>
+              <a href="https://www.youtube.com/@laurorobles" target="_blank" rel="noopener" class="brutal-btn">YOUTUBE TUTORIALS ↗</a>
+            </div>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-tag">SERVICIOS DE ESTUDIO // CHAPULTEPEC, CDMX</div>
+            <h3 class="feature-title">Producción, Scoring, Mezcla &amp; Mentoría 1-a-1</h3>
+            <ul class="clean-list">
+              <li><strong>Producción &amp; Scoring:</strong> Composición original para cine, arte contemporáneo y publicidad.</li>
+              <li><strong>Mezcla Crítica:</strong> Mezcla por stems, pulido de transitorios y traducción para sistemas de club.</li>
+              <li><strong>Asesoría 1-a-1:</strong> Diagnóstico de mezclas, flujo en Ableton Live y síntesis modular/DSP.</li>
+            </ul>
+            <div class="feature-actions">
+              <a href="mailto:laurorobles@gmail.com?subject=Consulta%20Estudio%20/%20Mentoria" class="brutal-btn">CONSULTAR DISPONIBILIDAD ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsection-header">
+          <span>GUMROAD SOUND PACKS &amp; RACKS</span>
+          <a href="https://laurorobles.gumroad.com" target="_blank" rel="noopener" class="inline-link">VER TODOS EN GUMROAD ↗</a>
+        </div>
+        <div id="grid-gumroad" class="catalog-grid"></div>
+      </section>
+
+      <!-- 07 // CV & WORLD TOUR -->
+      <section id="cv" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">07</span>
+            <span class="section-kicker">CURRICULUM VITAE // TIMELINE &amp; 67-CITY TOUR LOG</span>
+          </div>
+          <h2 class="section-title">CV &amp; WORLD TOUR</h2>
+        </div>
+
+        <!-- CAREER MILESTONES -->
+        <div class="cv-milestones">
+          <div class="cv-col">
+            <div class="cv-col-title">SELECTED EXHIBITIONS &amp; COMMISSIONS</div>
+            <div class="cv-row"><span>2026</span><span><strong>Kuboraum Editions [RAUM010]</strong> — LP Vinyl 12" &amp; Digital: <em>La Culebra (Live from the 60th Biennale di Venezia with TONO)</em></span></div>
+            <div class="cv-row"><span>2024</span><span><strong>60ª Bienal de Venecia (Arsenale)</strong> — Dirección musical &amp; composición, <em>La Culebra</em></span></div>
+            <div class="cv-row"><span>2023</span><span><strong>Festival TONO / Museo Anahuacalli</strong> — Idea original, concepto &amp; ópera experimental, <em>Atlacoya</em></span></div>
+            <div class="cv-row"><span>2022</span><span><strong>Museo Anahuacalli (CDMX)</strong> — Live Performance (21 Ene 2022)</span></div>
+            <div class="cv-row"><span>2016</span><span><strong>Art Basel Miami Beach</strong> — Showcase &amp; instalación sonora</span></div>
+            <div class="cv-row"><span>2014</span><span><strong>Red Bull Music Academy (Tokyo)</strong> — Residencia artística &amp; live performance</span></div>
+            <div class="cv-row"><span>2012</span><span><strong>Centro de Cultura Digital (CCD)</strong> — Co-curaduría &amp; investigación, <em>E-S-T-A-D-O</em></span></div>
+          </div>
+          <div class="cv-col">
+            <div class="cv-col-title">DIRECTION, LABELS &amp; FESTIVALS</div>
+            <div class="cv-row"><span>2015–</span><span><strong>Extasis Records</strong> — Fundador, Director Creativo, A&amp;R y desarrollador DSP</span></div>
+            <div class="cv-row"><span>2010–</span><span><strong>NAAFI</strong> — Co-fundador, productor y residente internacional</span></div>
+            <div class="cv-row"><span>FESTS</span><span>Sónar Barcelona, CTM Berlín, Unsound Cracovia, MUTEK MX, Ceremonia, NRMAL, Bahidorá</span></div>
+            <div class="cv-row"><span>CLUBS</span><span>Berghain / Säule (Berlín), OIL Club (Shenzhen), WWWβ (Tokyo), Nowadays (NYC), Corsica Studios (LDN)</span></div>
+            <div class="cv-row"><span>RADIO</span><span>Boiler Room (CDMX, Barcelona, Shenzhen, Puerto Escondido), NTS, The Lot Radio, XLR8R, SCR</span></div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE CYBERNETIC MAP -->
+        <div class="map-container-wrap">
+          <div class="map-toolbar">
+            <span class="font-mono">GEO_LOG // WORLD TOUR RADAR</span>
+            <div class="filter-bar" id="tour-filters">
+              <button class="filter-btn active" data-region="all">ALL</button>
+              <button class="filter-btn" data-region="europa">EUROPA</button>
+              <button class="filter-btn" data-region="asia">ASIA</button>
+              <button class="filter-btn" data-region="norteamerica">NORTEAMÉRICA</button>
+              <button class="filter-btn" data-region="latam">LATAM</button>
+              <button class="filter-btn" data-region="giras">GIRAS</button>
+            </div>
+          </div>
+          <div id="cyber-map" class="cyber-map"></div>
+        </div>
+
+        <!-- SEARCHABLE TOUR TABLE -->
+        <div class="table-controls">
+          <input type="text" id="tour-search" class="brutal-input" placeholder="FILTRAR POR CIUDAD, PAÍS, VENUE O AÑO..." />
+          <span id="tour-result-count" class="font-mono text-muted">67 REGISTROS</span>
+        </div>
+        <div class="table-wrap">
+          <table class="brutal-table">
+            <thead>
+              <tr>
+                <th>YEAR</th>
+                <th>CITY</th>
+                <th>COUNTRY</th>
+                <th>VENUE / FESTIVAL</th>
+                <th>NOTES</th>
+              </tr>
+            </thead>
+            <tbody id="tour-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 08 // PRESS ARCHIVE -->
+      <section id="press" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">08</span>
+            <span class="section-kicker">HEMEROTECA // INTERVIEWS, REVIEWS &amp; FEATURES</span>
+          </div>
+          <h2 class="section-title">PRESS ARCHIVE</h2>
+        </div>
+        <div id="grid-press" class="press-list"></div>
+      </section>
+
+      <!-- 09 // CONTACT & LINKS -->
+      <section id="contact" class="archive-section">
+        <div class="section-header">
+          <div class="section-meta">
+            <span class="section-index">09</span>
+            <span class="section-kicker">TRANSMISSION // BOOKING &amp; NETWORKS</span>
+          </div>
+          <h2 class="section-title">CONTACT &amp; LINKS</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-primary">
+            <div class="contact-label">DIRECT EMAIL // BOOKING, SCORING &amp; COMMISSIONS</div>
+            <a href="mailto:laurorobles@gmail.com" class="contact-email">laurorobles@gmail.com</a>
+            <p class="body-copy">
+              Disponible para presentaciones en vivo (DJ / Live), dirección musical, scoring para cine y arte contemporáneo, mezcla por stems y consultoría DSP/Ableton.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a href="https://laolaolao.bandcamp.com" target="_blank" rel="noopener" class="link-row"><span>BANDCAMP</span><span>laolaolao.bandcamp.com ↗</span></a>
+            <a href="https://soundcloud.com/lao" target="_blank" rel="noopener" class="link-row"><span>SOUNDCLOUD</span><span>soundcloud.com/lao ↗</span></a>
+            <a href="https://github.com/laurorobles" target="_blank" rel="noopener" class="link-row"><span>GITHUB (DSP)</span><span>github.com/laurorobles ↗</span></a>
+            <a href="https://laurorobles.gumroad.com" target="_blank" rel="noopener" class="link-row"><span>GUMROAD</span><span>laurorobles.gumroad.com ↗</span></a>
+            <a href="https://www.instagram.com/laolao/" target="_blank" rel="noopener" class="link-row"><span>INSTAGRAM</span><span>@laolao ↗</span></a>
+            <a href="https://www.youtube.com/@laurorobles" target="_blank" rel="noopener" class="link-row"><span>YOUTUBE</span><span>@laurorobles ↗</span></a>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2026 LAURO ROBLES // LAO — CDMX</span>
+          <span>CYBERNETIC BRUTALIST ARCHIVE V2.0</span>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- SLIDE-OVER DOSSIER DRAWER -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="dossier-drawer" class="dossier-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span id="drawer-id" class="font-mono">FILE // --</span>
+      <button id="drawer-close" class="sys-btn">CLOSE [✕]</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- MINIMAL PERSISTENT AUDIO DOCK (HIDDEN UNTIL PLAY) -->
+  <div id="audio-dock" class="audio-dock" hidden>
+    <div class="audio-dock-bar">
+      <div class="audio-dock-info">
+        <span class="status-dot"></span>
+        <span id="dock-source" class="sys-badge">AUDIO</span>
+        <span id="dock-title" class="font-mono truncate">STANDBY</span>
+      </div>
+      <div class="audio-dock-controls">
+        <button id="dock-minimize" class="sys-btn" title="Minimizar/Expandir">–</button>
+        <button id="dock-close" class="sys-btn" title="Cerrar">✕</button>
+      </div>
+    </div>
+    <div id="dock-player-wrap" class="dock-player-wrap"></div>
+  </div>
+
+</body>
+</html>
