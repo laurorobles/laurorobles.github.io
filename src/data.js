@@ -488,10 +488,10 @@ export const CATALOG_DATABASE = {
         "art-tono-atlacoya": {
             id: "art-tono-atlacoya",
             title: "Festival TONO (2023) — Atlacoya: El agua triste",
-            subtitle: "Zyanya (Azcapotzalco, CDMX) — Diseño Sonoro Inmersivo",
+            subtitle: "Zyanya (Azcapotzalco, CDMX) — Idea Original, Concepto y Música",
             type: "ÓPERA EXPERIMENTAL & SOUND DESIGN",
             year: "2023",
-            cover: "/images/covers/atlacoya.jpg",
+            cover: "/images/covers/atlacoya_tono.jpg",
             desc: "Creación conceptual y diseño sonoro inmersivo para la ópera experimental 'Atlacoya: El agua triste del Lago de Texcoco'. Reconstrucción acústica de memorias lacustres y arqueología sonora del Valle de México.",
             gallery: ["/images/covers/atlacoya.jpg", "/images/projects/atlacoya_2.png"],
             details: [
