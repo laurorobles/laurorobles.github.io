@@ -5,7 +5,7 @@ import { CATALOG_DATABASE, WORLD_TOUR_CITIES } from './data.js';
 // LAURO ROBLES // LAO — CYBERNETIC BRUTALIST ARCHIVE ENGINE (V2.0)
 // =========================================================================
 
-const ALBUM_IDS = ['chapultepec', 'clasicos_vol1', 'singularity'];
+const ALBUM_IDS = ['la_culebra_raum010', 'chapultepec', 'clasicos_vol1', 'singularity'];
 const EP_IDS = ['lo_que_queda', 'coastal_acid', 'protective_core', 'untitled_extasis027', 'perfil', 'catedral', 'amen_ep'];
 const SINGLE_IDS = ['sendero', 'guacamaya', 'fake_doi'];
 
@@ -71,8 +71,18 @@ function updateCounts() {
 
 const NEWS_HIGHLIGHTS = [
   {
+    date: '27 NOV 2026 // LP VINYL 12" & DIGITAL',
+    tag: 'NEW RELEASE',
+    title: '[RAUM010] La Culebra — Live from the 60th Biennale di Venezia with TONO',
+    desc: 'Grabación oficial de la presentación en la 60ª Bienal de Arte de Venecia (2024) junto a TONO. Editado por Kuboraum Editions en vinilo 12" y formato digital.',
+    itemId: 'la_culebra_raum010',
+    links: [
+      { label: 'KUBORAUM EDITIONS ↗', url: 'https://www.kuboraum.com/editions/' }
+    ]
+  },
+  {
     date: '2026 // WEB AUDIO & DSP',
-    tag: 'NUEVAS APPS',
+    tag: 'WEB APPS',
     title: 'Omnifon, Sonido 13 Piano & Extasis Rhythm (Web)',
     desc: 'Nuevos instrumentos experimentales y herramientas de síntesis DSP ejecutables directamente desde el navegador: síntesis algorítmica, microtonalidad inspirada en Julián Carrillo y caja de ritmos polirrítmica de 12-bit.',
     itemId: 'plugin-omnifon',
@@ -97,13 +107,6 @@ const NEWS_HIGHLIGHTS = [
     desc: 'Lanzamiento colaborativo editado por Terminal Records. Disponible para escucha directa y descarga en Bandcamp.',
     itemId: 'lo_que_queda',
     playId: 'lo_que_queda'
-  },
-  {
-    date: '2024 // BIENAL DE VENECIA',
-    tag: 'ARTE & ÓPERA',
-    title: 'La Culebra — 60ª Bienal de Venecia (Arsenale)',
-    desc: 'Dirección musical y composición original para la obra presentada en el Arsenale de Venecia, derivada del proyecto Atlacoya (Festival TONO / Museo Anahuacalli).',
-    itemId: 'art-bienal-venecia'
   }
 ];
 

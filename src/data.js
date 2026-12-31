@@ -4,6 +4,26 @@
 // =========================================================================
 
 export const CATALOG_DATABASE = {
+        "la_culebra_raum010": {
+            id: "la_culebra_raum010",
+            title: "[RAUM010] La Culebra — Live from the 60th Biennale di Venezia",
+            subtitle: "Kuboraum Editions × TONO — Digital / LP Vinyl 12\"",
+            type: "ÁLBUM EN VIVO (LP 12\")",
+            year: "2026",
+            cover: "/images/covers/la_culebra.jpg",
+            desc: "Grabación oficial en vivo de la presentación de La Culebra durante la 60ª Exposición Internacional de Arte de La Biennale di Venezia (2024) en colaboración con TONO. Editado por Kuboraum Editions en formato vinilo 12\" y digital el 27 de noviembre de 2026.",
+            details: [
+                "Catálogo: RAUM010 (Kuboraum Editions)",
+                "Formato: LP Vinyl 12\" & Digital",
+                "Lanzamiento: 27 de noviembre de 2026",
+                "Grabado en vivo en la 60ª Bienal de Venecia (2024) con TONO",
+                "Idea original, concepto y dirección musical: Lauro Robles (LAO)"
+            ],
+            streamType: null,
+            links: {
+                web: "https://www.kuboraum.com/editions/"
+            }
+        },
         "chapultepec": {
             id: "chapultepec",
             title: "Chapultepec (LP)",
