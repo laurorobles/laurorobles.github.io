@@ -899,19 +899,6 @@ export const CATALOG_DATABASE = {
             streamPayload: "https://soundcloud.com/lao",
             links: { sc: "https://soundcloud.com/lao" }
         },
-        "sc-trono-hierro": {
-            id: "sc-trono-hierro",
-            title: "Trono de Hierro (Lao Club Tool)",
-            subtitle: "Heavyweight Percussion Weapon",
-            type: "SOUNDCLOUD TRACK",
-            year: "2023",
-            cover: "/images/covers/amen_ep.jpg",
-            desc: "Herramienta de percusión visceral con metales procesados, resonadores de placas y sub-bajos continuos.",
-            details: ["Plataforma: SoundCloud", "BPM: 133 BPM"],
-            streamType: "soundcloud",
-            streamPayload: "https://soundcloud.com/lao",
-            links: { sc: "https://soundcloud.com/lao" }
-        },
 
         /* =========================================================
            GUMROAD PEDAGOGICAL PRODUCTS & TEMPLATES

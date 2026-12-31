@@ -5,17 +5,16 @@ import { CATALOG_DATABASE, WORLD_TOUR_CITIES } from './data.js';
 // LAURO ROBLES // LAO — CYBERNETIC BRUTALIST ARCHIVE ENGINE (V2.0)
 // =========================================================================
 
-const OFFICIAL_RELEASE_IDS = [
-  'lo_que_queda', 'chapultepec', 'coastal_acid', 'sendero',
-  'guacamaya', 'clasicos_vol1', 'protective_core', 'untitled_extasis027',
-  'fake_doi', 'singularity', 'perfil', 'catedral', 'amen_ep'
-];
+const ALBUM_IDS = ['chapultepec', 'clasicos_vol1', 'singularity'];
+const EP_IDS = ['lo_que_queda', 'coastal_acid', 'protective_core', 'untitled_extasis027', 'perfil', 'catedral', 'amen_ep'];
+const SINGLE_IDS = ['sendero', 'guacamaya', 'fake_doi'];
 
 const allEntries = Object.values(CATALOG_DATABASE);
 
-const officialReleases = OFFICIAL_RELEASE_IDS
-  .map(id => CATALOG_DATABASE[id])
-  .filter(Boolean);
+const albumsList = ALBUM_IDS.map(id => CATALOG_DATABASE[id]).filter(Boolean);
+const epsList = EP_IDS.map(id => CATALOG_DATABASE[id]).filter(Boolean);
+const singlesList = SINGLE_IDS.map(id => CATALOG_DATABASE[id]).filter(Boolean);
+const officialReleases = [...albumsList, ...epsList, ...singlesList];
 
 const soundcloudEdits = allEntries.filter(it => it.id.startsWith('sc-'));
 const artProjects = allEntries.filter(it => it.id.startsWith('art-'));
@@ -181,9 +180,11 @@ function renderCatalogCard(item) {
 function renderDiscography(filter = 'all') {
   const grid = $('#grid-discography');
   let items = [];
-  if (filter === 'official') items = officialReleases;
+  if (filter === 'albums') items = albumsList;
+  else if (filter === 'eps') items = epsList;
+  else if (filter === 'singles') items = singlesList;
   else if (filter === 'soundcloud') items = soundcloudEdits;
-  else items = [...officialReleases, ...soundcloudEdits];
+  else items = [...albumsList, ...epsList, ...singlesList, ...soundcloudEdits];
 
   grid.innerHTML = items.map(renderCatalogCard).join('');
 }
